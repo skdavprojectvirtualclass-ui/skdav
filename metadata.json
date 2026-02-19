@@ -1,0 +1,10 @@
+
+{
+  "name": "SKDAV SmartLearn",
+  "description": "A futuristic digital classroom platform featuring real-time live classes, attendance tracking, and manual test generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "display-capture"
+  ]
+}
